@@ -1,7 +1,4 @@
--- Tests de calidad en BigQuery. Todos tienen que devolver 0 filas.
-
--- 1. CLAVES PRIMARIAS DUPLICADAS
--- Agrupa por la clave y se queda con las que aparecen más de una vez
+-- Claves primarias repetidas
 
 SELECT 'pk_categorias' AS test, id_categoria, COUNT(*) AS veces
 FROM shoppy.categorias
@@ -24,8 +21,7 @@ GROUP BY id_suministro
 HAVING COUNT(*) > 1;
 
 
--- 2. CLAVES FORÁNEAS HUÉRFANAS
--- Une con la otra tabla y se queda con las filas que no encuentran pareja
+-- Claves foráneas que no existen
 
 SELECT 'fk_piezas_categoria' AS test, p.id_pieza, p.id_categoria
 FROM shoppy.piezas AS p
@@ -43,8 +39,7 @@ LEFT JOIN shoppy.piezas AS p ON s.id_pieza = p.id_pieza
 WHERE p.id_pieza IS NULL;
 
 
--- 3. CUADRE CON SQLITE
--- Compara las filas de cada tabla con las que hay en data/shoppy.db
+-- Mismas filas que en SQLite
 
 SELECT 'cuadre_filas' AS test, tabla, filas, esperadas
 FROM (
