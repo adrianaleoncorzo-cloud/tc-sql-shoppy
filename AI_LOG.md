@@ -18,7 +18,7 @@ Niveles: **0** sin IA · **1** consulta puntual, el trabajo es nuestro · **2** 
 | II · Diseño del modelo | | | | |
 | II · Esquema SQL | | | | |
 | II · Datos sintéticos y tests | | | | |
-| III · BigQuery | Álvaro | 3 | Unos 30 | En parte |
+| III · BigQuery | Álvaro | 2 | 5 importantes | En parte |
 
 ## Registro de prompts
 
