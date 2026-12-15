@@ -82,13 +82,16 @@ conexion.commit()
 print("100 piezas creadas")
 
 fecha_inicio = date(2024, 1, 1)
-fecha_fin = date.today()
+fecha_fin = date(2026, 11, 30)  # fecha fija para que los datos no cambien
 
 suministros_creados = 0
 
 while suministros_creados < 3000:
     proveedor = random.randint(1, 30)  # crear los 3000 suministros
     pieza = random.randint(1, 100)
+    # las piezas 86 a 100 solo tienen un proveedor
+    if pieza > 85:
+        proveedor = pieza - 85
 
     dias = (fecha_fin - fecha_inicio).days
     fecha = fecha_inicio + timedelta(days=random.randint(0, dias))
