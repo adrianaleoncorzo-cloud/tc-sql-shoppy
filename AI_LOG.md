@@ -18,8 +18,7 @@ Niveles: **0** sin IA · **1** consulta puntual, el trabajo es nuestro · **2** 
 | II · Diseño del modelo |Alejandro |  1| 1| sí |
 | II · Esquema SQL | Alejandro | 1 | 2 | sí |
 | II · Datos sintéticos y tests | Carolina | 1 | 4 | sí |
-| III · BigQuery | | | | |
- 
+| III · BigQuery | Álvaro | 2 | 5 importantes | En parte |
 
 ## Registro de prompts
 
@@ -160,3 +159,11 @@ Copiad este bloque por cada prompt que haya influido en vuestro trabajo.
 - **Comprobación:** Ejecuté las consultas y revisé que devolvieran resultados.
 - **Decisión propia:** Elegí qué información quería mostrar y qué consultas utilizar para demostrar el funcionamiento del modelo.
 
+### Parte III · Prompt 1
+
+- **Objetivo:** cargar los datos en BigQuery. En la Parte II usamos otros nombres (`proveedor_pieza`, `CodigoPieza`) y la celda del notebook no funcionaba tal cual.
+- **Prompt:** «y el profe no dira nada? es raro no?» (sobre cambiar la celda de carga)
+- **Respuesta relevante:** dos opciones, traducir los nombres al cargar o rehacer la base de datos de la Parte II.
+- **Cambios:** el código se quedó igual, pero pedimos comentarios más cortos.
+- **Comprobación:** las filas coinciden con SQLite y los 8 tests de calidad dan 0 filas.
+- **Decisión propia:** traducir al cargar, para no rehacer la Parte II.
