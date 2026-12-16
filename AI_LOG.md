@@ -4,7 +4,7 @@ Este registro no cuenta para la nota. Sirve para ver dónde vais solos y dónde 
 
 **Grupo:** 
 
-**Herramientas usadas:** (ChatGPT, Claude, Gemini, Copilot, el asistente de BigQuery... o ninguna)
+**Herramientas usadas:** (ChatGPT, Claude, Copilot)
 
 > El repositorio es público: no pongáis datos personales, IDs de proyecto ni contraseñas en los prompts que copiéis aquí.
 
